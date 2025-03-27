@@ -1,3 +1,4 @@
 # Welcome to the VCB Wiki!
 
-not much here for now though...
+You should probably start with {getting started wiki link}
+
